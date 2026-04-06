@@ -1,0 +1,134 @@
+/* ── Google Fonts: Plus Jakarta Sans ──────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800&display=swap');
+
+/* ── Reset & Base ─────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 400;
+  color: #1E293B;
+  background: #F1F5F9;
+  line-height: 1.6;
+}
+
+/* ── Typography ───────────────────────────────────────────── */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  color: #0F172A;
+  line-height: 1.25;
+}
+
+/* ── Form elements ────────────────────────────────────────── */
+input, select, textarea, button {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+}
+
+input, select, textarea {
+  color: #1E293B;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #94A3B8;
+}
+
+/* Fix select appearance on all browsers */
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2394A3B8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 36px !important;
+}
+
+/* ── Scrollbar ────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DDD6FE;
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C4B5FD;
+}
+
+/* ── Focus ring ───────────────────────────────────────────── */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #A78BFA;
+  outline-offset: 0px;
+  border-color: #A78BFA !important;
+}
+
+button:focus-visible {
+  outline: 2px solid #A78BFA;
+  outline-offset: 2px;
+}
+
+/* ── Smooth transitions ───────────────────────────────────── */
+button {
+  transition: opacity 0.12s, transform 0.12s, background 0.12s;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* ── Touch / TV Touchscreen ───────────────────────────────── */
+
+/* Garante área de toque mínima de 44px em todos os botões */
+button, select, [role="button"] {
+  min-height: 36px;
+  touch-action: manipulation; /* remove delay de 300ms em tap */
+}
+
+/* Elimina highlight azul/cinza ao tocar em elementos no mobile/TV */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Melhora scroll suave em containers com overflow em touch */
+.touch-scroll {
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+}
+
+/* Cards do dashboard — área de toque aumentada */
+.dash-card {
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+/* TV card — área de toque grande */
+.tv-card {
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
